@@ -1,0 +1,12 @@
+name: AbilityPlugin
+version: '1.0'
+main: io.smcode.abilityPlugin.AbilityPlugin
+api-version: '1.21'
+authors: [ AngelShiina ]
+commands:
+  ability:
+    description: you can use an ability
+    usage: /ability <lightning>
+  permissions:
+    abilities.use:
+      default: true
